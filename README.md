@@ -1,7 +1,8 @@
 # Hi, I'm Ritika Shrestha 👋
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritika-shrestha-817555252/) 
-[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white)](https://github.com/ritsth)  
+[![GitHub](https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white)](https://github.com/ritsth) 
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?logo=googlechrome&logoColor=white)](https://ritikashrestha.vercel.app/)
 
 📍 Columbus, OH | 📧 shrest_r2@denison.edu  
 ---
