@@ -6,7 +6,9 @@
 📍 Columbus, OH | 📧 shrest_r2@denison.edu  
 ---
 ## 💡 About Me
-Hi, I am Ritika, and I just completed my bachelor's in computer science and math at Denison University. Last summer, I interned as a software engineer at **TransCore**, where I worked with my team to build an AI-powered customer service chatbot. I used large language models such as LLaMA, Mistral, and Qwen, combined with retrieval-augmented generation. I deployed the system on Google Cloud virtual machines to automate FAQ responses and toll processing inquiries.
+Hi, I am Ritika, and after completing my bachelor's in computer science and math at Denison University, I have been working as a Data Engineer I at Aplos Data, where I create solutions for clients in Palantir Foundry.
+
+Last summer, I interned as a software engineer at **TransCore**, where I worked with my team to build an AI-powered customer service chatbot. I used large language models such as LLaMA, Mistral, and Qwen, combined with retrieval-augmented generation. I deployed the system on Google Cloud virtual machines to automate FAQ responses and toll processing inquiries.
 
 Recently, as a **Cornell Tech fellow**, I also worked on a project with **Nestlé** to identify flavor trends among consumers and predict future market demands.
 
