@@ -6,7 +6,7 @@
 📍 Columbus, OH | 📧 shrest_r2@denison.edu  
 ---
 ## 💡 About Me
-Hi, I am Ritika, and after completing my bachelor's in computer science and math at Denison University, I have been working as a Data Engineer I at Aplos Data, where I create solutions for clients in Palantir Foundry.
+Hi, I am Ritika, and after completing my bachelor's in computer science and math at Denison University, I have been working as a Data Engineer I at Aplos Data, where I create solutions for clients in **Palantir Foundry**.
 
 Last summer, I interned as a software engineer at **TransCore**, where I worked with my team to build an AI-powered customer service chatbot. I used large language models such as LLaMA, Mistral, and Qwen, combined with retrieval-augmented generation. I deployed the system on Google Cloud virtual machines to automate FAQ responses and toll processing inquiries.
 
@@ -27,6 +27,7 @@ These experiences sparked my interest in building automation solutions that impr
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=mysql&logoColor=white)  
 
 **Frameworks & Tools:**  
+![Palantir Foundry](https://img.shields.io/badge/Palantir%20Foundry-101113?logo=palantir&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white) 
 ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black) 
 ![.NET 8](https://img.shields.io/badge/.NET_8-512BD4?logo=dotnet&logoColor=white)
